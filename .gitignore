@@ -28,7 +28,7 @@ eval/diarization/assets/
 eval/diarization/results/
 
 # npm / python venvs
-node_modules/
+node_modules
 .venv/
 
 # Private monorepo re-integration checkout (Phase D) -- never present in a standalone clone.
