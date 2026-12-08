@@ -37,3 +37,6 @@ app-dist/
 # test/CI artifacts
 coverage/
 .DS_Store
+
+# Claude Code worktrees (subagent and --worktree checkouts): local only, never tracked.
+.claude/worktrees/
